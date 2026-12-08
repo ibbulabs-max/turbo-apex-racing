@@ -1,0 +1,18 @@
+{
+  "name": "Turbo Apex Racing",
+  "short_name": "Turbo Apex",
+  "description": "3D Three.js arcade circuit racing with drift VFX, nitro boost, and AI rivals.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#090d16",
+  "theme_color": "#007AFF",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

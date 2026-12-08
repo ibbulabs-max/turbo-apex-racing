@@ -1,0 +1,9 @@
+{
+  "appId": "com.ibrahimlabs.turboapex",
+  "appName": "Turbo Apex",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
